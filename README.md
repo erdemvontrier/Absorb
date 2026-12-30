@@ -4,8 +4,6 @@ A top-down 3D action game made with Unity. Fight your way through zombies and re
 
 **[Download it for free on itch.io](https://erdemvontrier.itch.io/absorb)**
 
-![Absorb gameplay](gameplay.gif)
-
 ## Controls
 
 | Key | Action |
